@@ -1,5 +1,3 @@
-# Benchmark dating apps/websites
-
 ## E-matching
 E-matching is een datingsite voor _hogeropgeleiden_, dit wil zeggen voor hbo'ers en academici. Om je aan te melden voor deze website moet je geld betalen.
 
